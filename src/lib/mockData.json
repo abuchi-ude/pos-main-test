@@ -1,0 +1,272 @@
+{
+  "categories": ["Vegies", "Grains", "Meat", "Fish", "Essentials", "Leaves", "Staple"],
+  "products": [
+    {
+      "id": "p001",
+      "name": "Red Onions",
+      "category": "Vegies",
+      "variants": [
+        { "variantId": "v001", "unit": "Painter", "price": 2500, "barcode": "00012425367819" },
+        { "variantId": "v002", "unit": "Units of 6", "price": 1000, "barcode": "00012425367820" },
+        { "variantId": "v003", "unit": "1/2 Painter", "price": 1300, "barcode": "00012425367821" },
+        { "variantId": "v004", "unit": "1/2 Basket", "price": 800, "barcode": "00012425367822" }
+      ]
+    },
+    {
+      "id": "p002",
+      "name": "Fresh Pepper",
+      "category": "Vegies",
+      "variants": [
+        { "variantId": "v005", "unit": "Painter", "price": 2700, "barcode": "00012425367823" },
+        { "variantId": "v006", "unit": "1/2 Painter", "price": 1400, "barcode": "00012425367824" },
+        { "variantId": "v007", "unit": "Basket", "price": 4500, "barcode": "00012425367825" }
+      ]
+    },
+    {
+      "id": "p003",
+      "name": "Tomatoes",
+      "category": "Vegies",
+      "variants": [
+        { "variantId": "v008", "unit": "Painter", "price": 3000, "barcode": "00012425367826" },
+        { "variantId": "v009", "unit": "1/2 Painter", "price": 1600, "barcode": "00012425367827" },
+        { "variantId": "v010", "unit": "Basket", "price": 5500, "barcode": "00012425367828" }
+      ]
+    },
+    {
+      "id": "p004",
+      "name": "Egusi hand peal",
+      "category": "Vegies",
+      "variants": [
+        { "variantId": "v011", "unit": "mill cup", "price": 3450, "barcode": "00012425367829" },
+        { "variantId": "v012", "unit": "Paint", "price": 6500, "barcode": "00012425367830" }
+      ]
+    },
+    {
+      "id": "p005",
+      "name": "Scotch Bonnet",
+      "category": "Vegies",
+      "variants": [
+        { "variantId": "v013", "unit": "Painter", "price": 2200, "barcode": "00012425367831" },
+        { "variantId": "v014", "unit": "1/2 Painter", "price": 1200, "barcode": "00012425367832" }
+      ]
+    },
+    {
+      "id": "p006",
+      "name": "Rice",
+      "category": "Grains",
+      "variants": [
+        { "variantId": "v015", "unit": "50kg bag", "price": 85000, "barcode": "00012425367833" },
+        { "variantId": "v016", "unit": "25kg bag", "price": 43000, "barcode": "00012425367834" },
+        { "variantId": "v017", "unit": "Paint", "price": 4500, "barcode": "00012425367835" }
+      ]
+    },
+    {
+      "id": "p007",
+      "name": "Beans",
+      "category": "Grains",
+      "variants": [
+        { "variantId": "v018", "unit": "50kg bag", "price": 72000, "barcode": "00012425367836" },
+        { "variantId": "v019", "unit": "Paint", "price": 3800, "barcode": "00012425367837" }
+      ]
+    },
+    {
+      "id": "p008",
+      "name": "Corn",
+      "category": "Grains",
+      "variants": [
+        { "variantId": "v020", "unit": "50kg bag", "price": 35000, "barcode": "00012425367838" },
+        { "variantId": "v021", "unit": "Paint", "price": 2000, "barcode": "00012425367839" }
+      ]
+    },
+    {
+      "id": "p009",
+      "name": "Sorghum",
+      "category": "Grains",
+      "variants": [
+        { "variantId": "v022", "unit": "50kg bag", "price": 28000, "barcode": "00012425367840" },
+        { "variantId": "v023", "unit": "Paint", "price": 1600, "barcode": "00012425367841" }
+      ]
+    },
+    {
+      "id": "p010",
+      "name": "Chicken",
+      "category": "Meat",
+      "variants": [
+        { "variantId": "v024", "unit": "Whole", "price": 8500, "barcode": "00012425367842" },
+        { "variantId": "v025", "unit": "1/2 kg", "price": 4500, "barcode": "00012425367843" }
+      ]
+    },
+    {
+      "id": "p011",
+      "name": "Beef",
+      "category": "Meat",
+      "variants": [
+        { "variantId": "v026", "unit": "1kg", "price": 5500, "barcode": "00012425367844" },
+        { "variantId": "v027", "unit": "1/2 kg", "price": 2800, "barcode": "00012425367845" }
+      ]
+    },
+    {
+      "id": "p012",
+      "name": "Goat Meat",
+      "category": "Meat",
+      "variants": [
+        { "variantId": "v028", "unit": "1kg", "price": 7000, "barcode": "00012425367846" },
+        { "variantId": "v029", "unit": "1/2 kg", "price": 3600, "barcode": "00012425367847" }
+      ]
+    },
+    {
+      "id": "p013",
+      "name": "Turkey",
+      "category": "Meat",
+      "variants": [
+        { "variantId": "v030", "unit": "Whole", "price": 15000, "barcode": "00012425367848" },
+        { "variantId": "v031", "unit": "1/2 bird", "price": 7800, "barcode": "00012425367849" }
+      ]
+    },
+    {
+      "id": "p014",
+      "name": "Catfish",
+      "category": "Fish",
+      "variants": [
+        { "variantId": "v032", "unit": "1kg", "price": 4500, "barcode": "00012425367850" },
+        { "variantId": "v033", "unit": "Whole", "price": 3500, "barcode": "00012425367851" }
+      ]
+    },
+    {
+      "id": "p015",
+      "name": "Mackerel",
+      "category": "Fish",
+      "variants": [
+        { "variantId": "v034", "unit": "1 piece", "price": 1500, "barcode": "00012425367852" },
+        { "variantId": "v035", "unit": "5 pieces", "price": 7000, "barcode": "00012425367853" }
+      ]
+    },
+    {
+      "id": "p016",
+      "name": "Stockfish",
+      "category": "Fish",
+      "variants": [
+        { "variantId": "v036", "unit": "Head", "price": 2500, "barcode": "00012425367854" },
+        { "variantId": "v037", "unit": "Full pack", "price": 8500, "barcode": "00012425367855" }
+      ]
+    },
+    {
+      "id": "p017",
+      "name": "Dried Crayfish",
+      "category": "Fish",
+      "variants": [
+        { "variantId": "v038", "unit": "Paint", "price": 3200, "barcode": "00012425367856" },
+        { "variantId": "v039", "unit": "Half paint", "price": 1700, "barcode": "00012425367857" }
+      ]
+    },
+    {
+      "id": "p018",
+      "name": "Groundnut Oil",
+      "category": "Essentials",
+      "variants": [
+        { "variantId": "v040", "unit": "75cl bottle", "price": 2700, "barcode": "00012425367858" },
+        { "variantId": "v041", "unit": "1 litre", "price": 3800, "barcode": "00012425367859" },
+        { "variantId": "v042", "unit": "5 litres", "price": 18000, "barcode": "00012425367860" }
+      ]
+    },
+    {
+      "id": "p019",
+      "name": "Palm Oil",
+      "category": "Essentials",
+      "variants": [
+        { "variantId": "v043", "unit": "75cl bottle", "price": 2000, "barcode": "00012425367861" },
+        { "variantId": "v044", "unit": "1 litre", "price": 2800, "barcode": "00012425367862" }
+      ]
+    },
+    {
+      "id": "p020",
+      "name": "Salt",
+      "category": "Essentials",
+      "variants": [
+        { "variantId": "v045", "unit": "500g pack", "price": 600, "barcode": "00012425367863" },
+        { "variantId": "v046", "unit": "1kg pack", "price": 1100, "barcode": "00012425367864" }
+      ]
+    },
+    {
+      "id": "p021",
+      "name": "Seasoning Cubes",
+      "category": "Essentials",
+      "variants": [
+        { "variantId": "v047", "unit": "50 cubes pack", "price": 800, "barcode": "00012425367865" },
+        { "variantId": "v048", "unit": "100 cubes pack", "price": 1500, "barcode": "00012425367866" }
+      ]
+    },
+    {
+      "id": "p022",
+      "name": "Ugu (Fluted Pumpkin)",
+      "category": "Leaves",
+      "variants": [
+        { "variantId": "v049", "unit": "Bundle", "price": 500, "barcode": "00012425367867" },
+        { "variantId": "v050", "unit": "Big Bundle", "price": 900, "barcode": "00012425367868" }
+      ]
+    },
+    {
+      "id": "p023",
+      "name": "Waterleaf",
+      "category": "Leaves",
+      "variants": [
+        { "variantId": "v051", "unit": "Bundle", "price": 400, "barcode": "00012425367869" },
+        { "variantId": "v052", "unit": "Big Bundle", "price": 700, "barcode": "00012425367870" }
+      ]
+    },
+    {
+      "id": "p024",
+      "name": "Bitter Leaf",
+      "category": "Leaves",
+      "variants": [
+        { "variantId": "v053", "unit": "Bundle", "price": 350, "barcode": "00012425367871" },
+        { "variantId": "v054", "unit": "Big Bundle", "price": 650, "barcode": "00012425367872" }
+      ]
+    },
+    {
+      "id": "p025",
+      "name": "Spinach",
+      "category": "Leaves",
+      "variants": [
+        { "variantId": "v055", "unit": "Bundle", "price": 450, "barcode": "00012425367873" },
+        { "variantId": "v056", "unit": "Big Bundle", "price": 800, "barcode": "00012425367874" }
+      ]
+    },
+    {
+      "id": "p026",
+      "name": "Garri",
+      "category": "Staple",
+      "variants": [
+        { "variantId": "v057", "unit": "50kg bag", "price": 45000, "barcode": "00012425367875" },
+        { "variantId": "v058", "unit": "Paint", "price": 2500, "barcode": "00012425367876" }
+      ]
+    },
+    {
+      "id": "p027",
+      "name": "Semovita",
+      "category": "Staple",
+      "variants": [
+        { "variantId": "v059", "unit": "1kg pack", "price": 2800, "barcode": "00012425367877" },
+        { "variantId": "v060", "unit": "500g pack", "price": 1500, "barcode": "00012425367878" }
+      ]
+    },
+    {
+      "id": "p028",
+      "name": "Yam",
+      "category": "Staple",
+      "variants": [
+        { "variantId": "v061", "unit": "Tuber (small)", "price": 2000, "barcode": "00012425367879" },
+        { "variantId": "v062", "unit": "Tuber (large)", "price": 4000, "barcode": "00012425367880" }
+      ]
+    },
+    {
+      "id": "p029",
+      "name": "Plantain",
+      "category": "Staple",
+      "variants": [
+        { "variantId": "v063", "unit": "Bunch", "price": 3500, "barcode": "00012425367881" },
+        { "variantId": "v064", "unit": "Half bunch", "price": 1800, "barcode": "00012425367882" }
+      ]
+    }
+  ]
+}
